@@ -1,0 +1,13 @@
+# Large binary asset (124MB jfleve.lgp exceeds GitHub limit)
+# Kept on disk + backed up to H: drive
+lang-ja/field/jfleve.lgp
+
+# Claude artifacts
+.claude/data/
+.project/session-transcripts/
+.project/session_handoffs/
+logs/
+*.log
+
+# OS
+.DS_Store
